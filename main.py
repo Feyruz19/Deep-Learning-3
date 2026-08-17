@@ -11,12 +11,12 @@ y = veri["target"].values
 x_t = torch.tensor(x, dtype=torch.float32)
 y_t = torch.tensor(y, dtype=torch.float32).view(-1, 1)
 
-# olceklendirme
+
 x_t[:, 0] /= 5000.0
 x_t[:, 2] /= 50.0
 x_t[:, 4] /= 5.0
 
-# train/test ayrimi (80/20)
+
 n = len(x_t)
 test_sayi = int(n * 0.2)
 idx = torch.randperm(n)
